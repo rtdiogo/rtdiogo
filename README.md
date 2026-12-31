@@ -1,10 +1,10 @@
 # Diogo Araújo
 
-**Analista fiscal em Maceió. Cruzo notas, SPED e dados para achar o que não bate.**
+**Analista Fiscal / Tax Manager e Analista de Dados**
 
-Trabalho com impostos desde 2018. No meio do caminho passei dois anos com dados numa empresa de telecomunicações, e hoje junto as duas experiências: apuro e reviso tributos, e construo ferramentas que fazem a parte repetitiva da conferência.
+Sou formado em Ciências Contábeis e trabalho na área fiscal desde 2018, em Maceió. Comecei com empresas do Simples Nacional e do Lucro Presumido. Hoje cuido da parte fiscal de uma carteira de 50 empresas, incluindo o Lucro Real, da apuração dos tributos à orientação sobre benefícios fiscais e Reforma Tributária.
 
-Sou formado em Ciências Contábeis e em Sistemas de Informação.
+A tecnologia veio com a segunda graduação, em Sistemas de Informação. Passei dois anos numa empresa de telecomunicações, onde validei dados com SQL, testei sistemas e criei painéis em Power BI. De volta ao fiscal, uso dados e IA para encontrar inconsistências e construo minhas próprias ferramentas de conferência.
 
 ## Projetos
 
@@ -46,11 +46,13 @@ Cursos recentes: Reforma Tributária do Consumo (Enap, 2026), Imersão em Lucro 
 <summary>In English</summary>
 <br>
 
-I'm a tax analyst in Maceió, Brazil, with degrees in Accounting and Information Systems. I have worked with Brazilian taxes since 2018, with two years in data at a telecom company in between. Today I review tax filings and build tools that take over the repetitive checking.
+**Tax Analyst / Tax Manager and Data Analyst**
+
+I have a degree in Accounting and have worked in tax since 2018, in Maceió, Brazil. Today I handle the taxes of a portfolio of 50 companies. My second degree is in Information Systems, and I spent two years at a telecom company validating data with SQL, testing systems and building Power BI dashboards. I now use data and AI to find inconsistencies, and I build my own checking tools.
 
 - **[Agente de vagas](https://github.com/rtdiogo/agente-de-vagas)** reads your resume, searches more than ten job sites and scores each opening from 0 to 100. Python, public.
 - **Agente fiscal** checks invoices against tax files, prepares tax calculations and simulates Brazil's new consumption taxes. Python, private.
 - **EATS** helps people choose where to eat in Maceió, on Android and iOS. TypeScript, React Native, Expo and Supabase. In development, private.
 
-I also work with Power BI, SQL and Excel, and I speak English at C1 level.
+I speak English at C1 level.
 </details>
